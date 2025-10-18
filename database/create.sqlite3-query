@@ -1,0 +1,10 @@
+-- database: ../database.sqlite
+
+SELECT * FROM "table-name";
+
+create table employees (
+  id integer not null primary key autoincrement,
+  name varchar(255),
+  city varchar(255),
+  salary decimal
+);
