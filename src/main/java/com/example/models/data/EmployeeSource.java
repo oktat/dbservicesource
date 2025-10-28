@@ -11,7 +11,7 @@ import java.util.Optional;
 import com.example.models.database.DatabaseAccessible;
 import com.example.models.domains.Employee;
 
-public class EmployeeSource implements DataAccessible {
+public class EmployeeSource implements DataAccessible<Employee> {
   Connection conn = null;
   public EmployeeSource(DatabaseAccessible databaseAccessible) {
     conn = databaseAccessible.connect().get();

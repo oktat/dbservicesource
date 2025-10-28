@@ -11,7 +11,7 @@ import com.example.models.domains.Employee;
 public class Main {
     public static void main(String[] args) {
         System.out.println("Adatbázis...");
-        DataAccessible employeeSource = new EmployeeSource(new Sqlite());
+        DataAccessible<Employee> employeeSource = new EmployeeSource(new Sqlite());
         // Employee employee = new Employee("Szilvia", "Szeged", new BigDecimal("250000"));
         // employeeSource.store(employee);
         List<Employee> employees = employeeSource.findAll();

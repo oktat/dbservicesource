@@ -6,9 +6,9 @@ import com.example.models.data.DataAccessible;
 import com.example.models.domains.Employee;
 
 public class EmployeeService {
-  private final DataAccessible dataAccessible;
+  private final DataAccessible<Employee> dataAccessible;
 
-  public EmployeeService(DataAccessible dataAccessible) {
+  public EmployeeService(DataAccessible<Employee> dataAccessible) {
     this.dataAccessible = dataAccessible;
   }
 

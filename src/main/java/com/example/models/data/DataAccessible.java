@@ -3,12 +3,10 @@ package com.example.models.data;
 import java.util.List;
 import java.util.Optional;
 
-import com.example.models.domains.Employee;
-
-public interface DataAccessible {
-  Optional<Employee> findById(int id);
-  List<Employee> findAll();
-  void store(Employee employee);
+public interface DataAccessible<T> {
+  Optional<T> findById(int id);
+  List<T> findAll();
+  void store(T employee);
   void delete(int id);
-  void update(int id, Employee employee);
+  void update(int id, T employee);
 }
